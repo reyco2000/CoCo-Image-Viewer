@@ -13,6 +13,8 @@ Supported formats:
 - CLP: MAX-10 clipboard picture format
 - TNY: Atari ST Tiny format
 - NIB: Nibble compressed format
+- IMG: Digiscan RASCAN format
+- HR: RASCAN CoCo 3 Video RAM sequence
 
 Also includes DSK image handling for reading CoCo disk images.
 """
@@ -29,6 +31,8 @@ from .pcx_format import convert_pcx_to_ppm
 from .clp_format import convert_clp_to_ppm
 from .tny_format import convert_tny_to_ppm
 from .nib_format import convert_nib_to_ppm
+from .img_format import convert_img_to_ppm
+from .hr_format import convert_hr_to_ppm
 
 # Utilities (for advanced use)
 from .utils import getbit, pack, clip
@@ -49,6 +53,8 @@ __all__ = [
     "convert_clp_to_ppm",
     "convert_tny_to_ppm",
     "convert_nib_to_ppm",
+    "convert_img_to_ppm",
+    "convert_hr_to_ppm",
     # Utilities
     "getbit",
     "pack",
